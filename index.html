@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="shortcut icon" href="https://media.istockphoto.com/id/1458261887/photo/calculator-isolated-on-white-background-3d-render.jpg?s=612x612&w=0&k=20&c=VKTQQXUh7M1nb2Ui2nBdmh2x1TNVLNhXrPADwfYv39c=">
+    <!-- tailwind link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+    <script src="./script.js"></script>
+</head>
+
+<body class="bg-lime-200 flex items-center justify-center">
+
+    <div class="m-20">
+        <h1 class="text-center fw-bold text-4xl pb-2">Calculator</h1>
+        <div class="items-center">
+            <div class="w-80 h-10 p-2 bg-gray-50  border border-lime-300"><input id="result" type="text" placeholder="enter no"></div>
+            <!-- row1 -->
+            <div class="flex ">
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(7)">7</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(8)">8</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(9)">9</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber('*')">x</button></div>
+            </div>
+            <!-- row2 -->
+            <div class="flex">
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(4)">4</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(5)">5</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(6)">6</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber('-')">-</button></div>
+            </div>
+            <!-- row3 -->
+           <div class="flex">
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(1)">1</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(2)">2</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(3)">3</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber('+')">+</button></div>
+           </div>
+            <!-- row4 -->
+            <div class="flex">
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="clearText()">AC</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber(0)">0</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="displayNumber('/')">/</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="calculate()">=</button></div>
+            </div>
+            <!-- row5 -->
+           <div class="flex">
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 border border-lime-300"><button type="button" onclick="lastDigit()">back</button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2"><button type="button" onclick="lastDigit()"></button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 "><button type="button" onclick="lastDigit()"></button></div>
+                <div class="w-20 h-10 bg-gray-50 pl-10 pt-2 "><button type="button" onclick="lastDigit()"></button></div>
+           </div>
+        </div>
+    </div>
+</body>
+
+</html>
